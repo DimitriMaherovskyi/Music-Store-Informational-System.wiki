@@ -1,0 +1,1 @@
+The system is focused on selling music and collecting statistics. The decision support part of the system recognizes the most liquid and unmarketable goods, basing on statistics, so it will help a small entrepreneur to increase the productivity of his or her business.
