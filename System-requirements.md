@@ -1,8 +1,8 @@
 1.	Report generation
-   *  •	    Products in shop
-*     •	    Selling & buying history
-*     •	    Information about products
-*     •	    Distributors products
+    •	    Products in shop
+    •	    Selling & buying history
+    •	    Information about products
+    •	    Distributors products
 2.	Transactions
     •	    Buying products from distributors
     •	    Selling products to customers
