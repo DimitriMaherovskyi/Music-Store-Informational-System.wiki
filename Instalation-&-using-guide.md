@@ -12,3 +12,11 @@
 <p>![](http://imageshack.com/a/img922/6122/GXZrN8.png)
 <p>5.Configue link to database. In Visual Studio -> Solution Explorer open MusicShop.DesktopUI, than open there App.config file:
 <p>![](http://imageshack.com/a/img921/6016/vSoqnZ.png)
+<p> Next write a connection string.
+<p> Tip: Don't forget to write your server's address
+![](http://imageshack.com/a/img922/3347/2k18qi.png)
+<p>6. Build the project (Pressing ctrl-shift-b). After building go to the path -> MusicShop -> DesktopUI -> Bin -> Debug/Release.
+<p>There is .exe file of the program.
+<7>. Run program as administrator.
+<p>![](http://imageshack.com/a/img923/6232/lFoRVJ.png)
+ 
