@@ -11,4 +11,4 @@
 <p>You must get this as a result:
 <p>![](http://imageshack.com/a/img922/6122/GXZrN8.png)
 <p>5.Configue link to database. In Visual Studio -> Solution Explorer open MusicShop.DesktopUI, than open there App.config file:
-<p>http://imageshack.com/a/img921/6016/vSoqnZ.png
+<p>![](http://imageshack.com/a/img921/6016/vSoqnZ.png)
