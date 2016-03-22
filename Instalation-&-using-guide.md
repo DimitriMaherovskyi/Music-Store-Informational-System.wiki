@@ -7,3 +7,6 @@
 ![](http://imageshack.com/a/img924/2564/0dSYht.png)
 <p>3. File -> Open -> File. Then choose these database scripts:
 ![](http://imageshack.com/a/img921/4797/Yb7Jd7.png)
+<p>Run queries (By pressing F5 button) in such sequence: CreateDB ->  Procedures -> Insert Into
+<p> You must get this as a result:
+![](http://imageshack.com/a/img922/6122/GXZrN8.png)
