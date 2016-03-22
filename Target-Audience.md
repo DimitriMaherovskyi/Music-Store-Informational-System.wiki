@@ -1,1 +1,1 @@
-Owners of music stores or little networks of them, production sellers. 
+Sellers in music stores. 
