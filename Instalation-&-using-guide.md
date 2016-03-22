@@ -1,2 +1,7 @@
 <p>1. After downloading project open it in visual studio. Press the solution item:
-<>![](http://imageshack.com/a/img924/7589/T3qXTf.png)
+![](http://imageshack.com/a/img924/7589/T3qXTf.png)
+<p>2. Open the SQL Server Management Studio, after connect to your server.
+<p>Tip: If you don't have your server - connect to local database
+<p>String for SQL SMS 2014: (localdb)\MSSQLLocalDB
+<p>String for SQL SQL 2012: (localdb)\v11.0
+![](http://imageshack.com/a/img924/2564/0dSYht.png)
