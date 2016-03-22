@@ -17,6 +17,7 @@
 ![](http://imageshack.com/a/img922/3347/2k18qi.png)
 <p>6. Build the project (Pressing ctrl-shift-b). After building go to the path -> MusicShop -> DesktopUI -> Bin -> Debug/Release.
 <p>There is .exe file of the program.
-<7>. Run program as administrator.
+<p>7. Run program as administrator.
 <p>![](http://imageshack.com/a/img923/6232/lFoRVJ.png)
- 
+<p>8.1. Login: Gann, Password: 12345
+<p>8.2. Login: Sins, Password: qwerty
