@@ -1,3 +1,3 @@
 1.	Shopping cart
-2.	Highlight the most liquid and unmarketable products
+2.	Printing check
 3.	Autocomplete
