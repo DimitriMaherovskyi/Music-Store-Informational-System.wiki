@@ -3,5 +3,7 @@
 <p>2. Open the SQL Server Management Studio, after connect to your server.
 <p>Tip: If you don't have your server - connect to local database
 <p>String for SQL SMS 2014: (localdb)\MSSQLLocalDB
-<p>String for SQL SQL 2012: (localdb)\v11.0
+<p>String for SQL SMS 2012: (localdb)\v11.0
 ![](http://imageshack.com/a/img924/2564/0dSYht.png)
+<p>3. File -> Open -> File. Then choose these database scripts:
+![](http://imageshack.com/a/img921/4797/Yb7Jd7.png)
